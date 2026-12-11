@@ -69,12 +69,7 @@
       <p><a href="https://github.com/itsdivyanshux23/Nsu.zicom">View repository →</a></p>
       <sub>HTML · CSS · Web</sub>
     </td>
-    <td width="50%" valign="top">
-      <h3>🎮 Stick Man Ultimate Anime</h3>
-      <p>An anime-inspired game project. Explore the repository for its current implementation.</p>
-      <p><a href="https://github.com/itsdivyanshux23/sticky-man-ultimate-anime">View repository →</a></p>
-      <sub>Game development · Web</sub>
-    </td>
+
   </tr>
   <tr>
     <td width="50%" valign="top">
