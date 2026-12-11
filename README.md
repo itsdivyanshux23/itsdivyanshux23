@@ -8,6 +8,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:312E81,100:2563EB&height=190&section=header&text=DIVYANSHU&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20IDEAS%20INTO%20SOFTWARE&descAlignY=60&descSize=14" width="100%" alt="Divyanshu profile banner" />
 
   <h3>Computer Science Student · Multi-disciplinary Developer</h3>
+  <p><img src="https://komarev.com/ghpvc/?username=itsdivyanshux23&style=flat-square&color=2563EB&label=PROFILE+VIEWS" alt="Profile views" /> <img src="https://img.shields.io/github/followers/itsdivyanshux23?style=flat-square&color=7C3AED&label=FOLLOWERS" alt="GitHub followers" /> <img src="https://img.shields.io/github/stars/itsdivyanshux23?style=flat-square&color=0EA5E9&label=TOTAL+STARS" alt="GitHub stars" /></p>
 
   <p>
     Exploring the intersection of <strong>AI, software engineering, web development</strong> and practical technology.
@@ -101,7 +102,13 @@ AI applications + local models
 Cloud and cybersecurity fundamentals
 ```
 
-## GitHub activity
+## GitHub dashboard
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=itsdivyanshux23&theme=algolia&no-frame=true&no-bg=true&row=1&column=6" width="100%" alt="GitHub achievement trophies" />
+</div>
+
+### Stats at a glance
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=itsdivyanshux23&show_icons=true&hide_border=true&bg_color=0B1020&title_color=60A5FA&icon_color=A78BFA&text_color=CBD5E1" height="165" alt="GitHub statistics" />
@@ -110,6 +117,12 @@ Cloud and cybersecurity fundamentals
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=itsdivyanshux23&hide_border=true&background=0B1020&ring=60A5FA&fire=A78BFA&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8" width="70%" alt="GitHub contribution streak" />
+</div>
+
+### Contribution activity
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsdivyanshux23&bg_color=0B1020&color=CBD5E1&line=60A5FA&point=A78BFA&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph" />
 </div>
 
 ---
