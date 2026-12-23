@@ -6,7 +6,7 @@
 
 I build practical software projects and explore AI, developer tooling, and modern web applications.
 
-[Repositories](https://github.com/itsdivyanshux23?tab=repositories) · [Portfolio](https://github.com/itsdivyanshux23)
+[Repositories](https://github.com/itsdivyanshux23?tab=repositories) · [GitHub profile](https://github.com/itsdivyanshux23)
 
 </div>
 
@@ -15,19 +15,19 @@ I build practical software projects and explore AI, developer tooling, and moder
 ## Featured projects
 
 ### [Aster AI](https://github.com/itsdivyanshux23/aster-ai-asstiant)
-A local-first knowledge assistant for importing documents, organizing knowledge spaces, retrieving relevant evidence, and chatting with a locally hosted model.
+A local-first document assistant with chat, document ingestion, retrieval, and persistent conversation history using a locally hosted Ollama model.
 
-**Focus:** Python · FastAPI · React · Streamlit · SQLite · Ollama
+**Repository stack:** Python · Streamlit · Ollama · SQLite · PyMuPDF
 
 ### [FAULTLINE](https://github.com/itsdivyanshux23/faultline)
 A visual architecture editor for designing distributed-system topologies, inspecting services, saving diagrams locally, and exploring a basic request-load preview.
 
-**Focus:** React · TypeScript · Vite · Zustand · XYFlow
+**Stack:** React · TypeScript · Vite · Zustand · XYFlow
 
 ### [Campus Career Hub](https://github.com/itsdivyanshux23/college)
 A student career workspace for tracking applications, skills, certificates, interviews, and portfolio projects.
 
-**Focus:** React · TypeScript · FastAPI · PostgreSQL · GitHub Actions
+**Stack:** React · TypeScript · FastAPI · PostgreSQL · GitHub Actions
 
 ---
 
