@@ -71,6 +71,7 @@
 - Building maintainable full-stack applications
 - Writing reliable APIs and working with relational databases
 - Improving testing, documentation, and CI workflows
+- Applying dependency security updates and keeping build pipelines reliable
 - Exploring practical AI and local-first application design
 
 ---
