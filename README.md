@@ -45,9 +45,10 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/itsdivyanshux23/NSS-ORPHAN">NSS-ORPHAN</a></h3>
-      <p>An IT-focused community project exploring how technology can support children and social initiatives.</p>
-      <p><a href="https://github.com/itsdivyanshux23/NSS-ORPHAN">View repository →</a></p>
+      <h3><a href="https://github.com/itsdivyanshux23/sticky-man-ultimate-">Sticky Man Ultimate</a></h3>
+      <p>A browser-based anime-inspired fighting game with tournament, training, duel, and local two-player modes.</p>
+      <p><sub>HTML · CSS · JavaScript · Web Audio API</sub></p>
+      <p><a href="https://github.com/itsdivyanshux23/sticky-man-ultimate-">View source →</a></p>
     </td>
     <td width="50%" valign="top">
       <h3>More experiments</h3>
@@ -70,6 +71,7 @@
 - Building maintainable full-stack applications
 - Writing reliable APIs and working with relational databases
 - Improving testing, documentation, and CI workflows
+- Applying dependency security updates and keeping build pipelines reliable
 - Exploring practical AI and local-first application design
 
 ---
